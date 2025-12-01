@@ -1,0 +1,8 @@
+{
+  "name": "ZapConnect CRM",
+  "description": "Uma interface de chat profissional inspirada no WhatsApp com suporte a multimídia e respostas inteligentes via IA.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
